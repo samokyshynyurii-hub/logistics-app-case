@@ -6,7 +6,8 @@
 > so this repository contains **no code** — only a description and screens recreated with **sample data**
 > (all names, phone numbers, IMEIs, addresses and tracking numbers are made up).
 
-![Ship orders](screenshots/2-ship.png)
+### ▶ Watch the 1-minute video
+[![Watch the video](media/logistics-thumbnail.png)](media/logistics-demo.mp4)
 
 ## The client
 A company that ships corporate phones and tablets to employees of several business clients across the US and Canada

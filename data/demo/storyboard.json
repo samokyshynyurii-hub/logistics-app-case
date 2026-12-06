@@ -1,0 +1,92 @@
+{
+  "brand": "Device Logistics App",
+  "thumbnail_scene": 3,
+  "scenes": [
+    {
+      "type": "title",
+      "duration": 5,
+      "title": "5 tools for every box. By hand.",
+      "subtitle": "Order sheet, inventory, carrier portal, label template, FedEx — for each phone you ship.",
+      "caption": "A shipping team that sends company phones every day"
+    },
+    {
+      "type": "bullets",
+      "duration": 6,
+      "title": "One app instead",
+      "items": [
+        "Scan the device — mistakes are blocked",
+        "A bot activates the line on the carrier portal",
+        "4x6 labels print by themselves",
+        "FedEx label + tracking in one click"
+      ],
+      "caption": "Built and used by a real team every day"
+    },
+    {
+      "type": "image",
+      "duration": 6,
+      "title": "Every client and bot on one screen",
+      "path": "../../screenshots/1-home.png",
+      "crop": [0.0, 0.0, 1.0, 0.62],
+      "badge": "SAMPLE DATA",
+      "caption": "Client data is confidential — screens use sample data"
+    },
+    {
+      "type": "image",
+      "duration": 8,
+      "title": "1. Scan → 2. Number → 3. Label → 4. FedEx",
+      "path": "../../screenshots/2-ship.png",
+      "crop": [0.32, 0.12, 1.0, 0.70],
+      "badge": "SAMPLE DATA",
+      "caption": "Each box walks through four steps"
+    },
+    {
+      "type": "bullets",
+      "duration": 7,
+      "title": "Safe by design",
+      "items": [
+        "IMEI checked against inventory before anything is saved",
+        "The bot checks the line twice before it changes a number",
+        "Two people can't ship the same box",
+        "Every scan, label and shipment goes to a log"
+      ],
+      "caption": "No wrong phone in the wrong box"
+    },
+    {
+      "type": "image",
+      "duration": 7,
+      "title": "Today: what to collect, ship and track",
+      "path": "../../screenshots/3-today.png",
+      "crop": [0.0, 0.06, 1.0, 0.92],
+      "badge": "SAMPLE DATA",
+      "caption": "Calendar, chart and every order of the day"
+    },
+    {
+      "type": "image",
+      "duration": 6,
+      "title": "Inventory that updates itself",
+      "path": "../../screenshots/4-inventory.png",
+      "crop": [0.0, 0.06, 1.0, 0.70],
+      "badge": "SAMPLE DATA",
+      "caption": "Low-stock warnings before you run out"
+    },
+    {
+      "type": "bullets",
+      "duration": 6,
+      "title": "Built for your team",
+      "items": [
+        "Your sheets, portals and carriers",
+        "Barcode scanners and thermal label printers",
+        "Auto-updates on every PC",
+        "Step-by-step help inside the app"
+      ],
+      "caption": "30 releases in 4 weeks — shaped by the team's feedback"
+    },
+    {
+      "type": "cta",
+      "duration": 6,
+      "title": "Stop doing it by hand",
+      "subtitle": "I build custom apps and portal bots for shipping and warehouse teams.",
+      "button": "Message me — let's automate your process"
+    }
+  ]
+}
