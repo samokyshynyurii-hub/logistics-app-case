@@ -52,4 +52,4 @@ Python · Selenium · Google Sheets API + Apps Script web app · FedEx REST API 
 ---
 
 **Need something like this for your team?** I build automation for shipping, inventory and web portals.
-[Hire me on Fiverr](https://www.fiverr.com/automate_yuri) · see also [ShipBot](https://github.com/samokyshynyurii-hub/shipbot-demo) (open-source demo).
+[Email me](mailto:samokyshyn.yurii@gmail.com) · see also [ShipBot](https://github.com/samokyshynyurii-hub/shipbot-demo) (open-source demo).
